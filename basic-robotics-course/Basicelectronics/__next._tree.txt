@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/812741baac75b41e.css","style"]
+:HL["/_next/static/chunks/eef7ddc9d72186ce.css","style"]
 :HL["https://i0.wp.com/www.makerspaces.com/wp-content/uploads/2017/05/multimeter-and-lead.jpg?resize=700%2C562&ssl=1","image"]
 :HL["https://i2.wp.com/www.makerspaces.com/wp-content/uploads/2017/05/test-leads.jpg?resize=387%2C254&ssl=1","image"]
 :HL["https://i0.wp.com/www.makerspaces.com/wp-content/uploads/2017/05/wire-snippers.jpg?resize=387%2C254&ssl=1","image"]
@@ -13,4 +13,4 @@
 :HL["https://i1.wp.com/www.makerspaces.com/wp-content/uploads/2017/05/LEDs-small.jpg?resize=372%2C300&ssl=1","image"]
 :HL["https://i0.wp.com/www.makerspaces.com/wp-content/uploads/2017/05/relay.jpg?resize=396%2C350&ssl=1","image"]
 :HL["https://i1.wp.com/www.makerspaces.com/wp-content/uploads/2017/05/determine-the-size-of-a-resistor.jpg?resize=492%2C400&ssl=1","image"]
-0:{"buildId":"iEX2Bw_kBrGTGfDu4c8c9","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"section","paramType":"d","paramKey":"basic-robotics-course","hasRuntimePrefetch":false,"slots":{"children":{"name":"slug","paramType":"d","paramKey":"Basicelectronics","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+0:{"buildId":"y2nggnzojdlEICsIG_1B9","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"section","paramType":"d","paramKey":"basic-robotics-course","hasRuntimePrefetch":false,"slots":{"children":{"name":"slug","paramType":"d","paramKey":"Basicelectronics","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}

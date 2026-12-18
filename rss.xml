@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+  <title>Santosh Dahal — Research notes</title>
+  <description>Research notes, model releases and experiments in speech and AI.</description>
+  <link>https://www.suntos.com.np/notes</link>
+  <atom:link href="https://www.suntos.com.np/rss.xml" rel="self" type="application/rss+xml" />
+  <language>en</language>
+  <item>
+      <title>SETU translates Nepali in two scripts into English</title>
+      <link>https://www.suntos.com.np/notes/setu</link>
+      <guid>https://www.suntos.com.np/notes/setu</guid>
+      <category>Model release</category>
+      <description>Explore three translation examples and run the ONNX model on a CPU.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+<item>
+      <title>What 57 Nepali speakers reveal about speech recognition</title>
+      <link>https://www.suntos.com.np/notes/nepali-english-benchmark</link>
+      <guid>https://www.suntos.com.np/notes/nepali-english-benchmark</guid>
+      <category>Benchmark</category>
+      <description>Four recognizers struggled on the same recordings. How much of that gap can we attribute to accent?</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+<item>
+      <title>What changes when we hold out an accent?</title>
+      <link>https://www.suntos.com.np/notes/accent-transfer</link>
+      <guid>https://www.suntos.com.np/notes/accent-transfer</guid>
+      <category>Experiment</category>
+      <description>Two MoPE-LoRA experiments answer different questions about adapting a speech recognizer.</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+</channel></rss>

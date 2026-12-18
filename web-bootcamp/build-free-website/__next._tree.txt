@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/812741baac75b41e.css","style"]
+:HL["/_next/static/chunks/eef7ddc9d72186ce.css","style"]
 :HL["/github-account-01.png","image"]
 :HL["/Join-github.jpg","image"]
 :HL["/import-repo-github.png","image"]
@@ -15,4 +15,4 @@
 :HL["/cnamedottk.png","image"]
 :HL["/changenameserver.png","image"]
 :HL["/changenameserverafter.png","image"]
-0:{"buildId":"iEX2Bw_kBrGTGfDu4c8c9","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"section","paramType":"d","paramKey":"web-bootcamp","hasRuntimePrefetch":false,"slots":{"children":{"name":"slug","paramType":"d","paramKey":"build-free-website","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+0:{"buildId":"y2nggnzojdlEICsIG_1B9","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"section","paramType":"d","paramKey":"web-bootcamp","hasRuntimePrefetch":false,"slots":{"children":{"name":"slug","paramType":"d","paramKey":"build-free-website","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}

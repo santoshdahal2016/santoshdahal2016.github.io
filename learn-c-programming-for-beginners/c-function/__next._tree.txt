@@ -1,6 +1,6 @@
-:HL["/_next/static/chunks/fc82728a88517262.css","style"]
+:HL["/_next/static/chunks/0bea2180bc57c6a2.css","style"]
 :HL["/types-of-function-in-c.gif","image"]
 :HL["/functions-and-arguments.gif","image"]
 :HL["/passing-argument-c-functions.jpg","image"]
 :HL["/return-statement-c-functions.jpg","image"]
-0:{"buildId":"qFrv93XI8PLwvD7NyrNxk","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"section","paramType":"d","paramKey":"learn-c-programming-for-beginners","hasRuntimePrefetch":false,"slots":{"children":{"name":"slug","paramType":"d","paramKey":"c-function","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+0:{"buildId":"N1fC7mLMDbEeJUVhvpPsF","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"section","paramType":"d","paramKey":"learn-c-programming-for-beginners","hasRuntimePrefetch":false,"slots":{"children":{"name":"slug","paramType":"d","paramKey":"c-function","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}

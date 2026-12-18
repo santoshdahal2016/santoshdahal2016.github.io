@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/18c5f049fca10e49.css","style"]
+:HL["/_next/static/chunks/fc82728a88517262.css","style"]
 :HL["/map-representation.png","image"]
 :HL["/view-representation.png","image"]
 :HL["/route-representation.png","image"]
@@ -6,4 +6,4 @@
 :HL["/geometric-representation.png","image"]
 :HL["/landmark-representatio.png","image"]
 :HL["/Dijkstra_Animation.gif","image"]
-0:{"buildId":"oA8t0mkQM54bZClcdvL7e","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"section","paramType":"d","paramKey":"create-own-python-robotics-simulator","hasRuntimePrefetch":false,"slots":{"children":{"name":"slug","paramType":"d","paramKey":"robot-path-planning","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+0:{"buildId":"qFrv93XI8PLwvD7NyrNxk","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"section","paramType":"d","paramKey":"create-own-python-robotics-simulator","hasRuntimePrefetch":false,"slots":{"children":{"name":"slug","paramType":"d","paramKey":"robot-path-planning","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}

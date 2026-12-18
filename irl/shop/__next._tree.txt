@@ -1,8 +1,8 @@
-:HL["/_next/static/chunks/18c5f049fca10e49.css","style"]
+:HL["/_next/static/chunks/fc82728a88517262.css","style"]
 :HL["/HC-SR04-Ultrasonic.png","image"]
 :HL["/pir_sensor.jpg","image"]
 :HL["/Bluethooth_HC-05.jpg","image"]
 :HL["/arduino.png","image"]
 :HL["/4X7 Wheel.jpg","image"]
 :HL["/caster_wheel.jpg","image"]
-0:{"buildId":"oA8t0mkQM54bZClcdvL7e","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"section","paramType":"d","paramKey":"irl","hasRuntimePrefetch":false,"slots":{"children":{"name":"slug","paramType":"d","paramKey":"shop","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+0:{"buildId":"qFrv93XI8PLwvD7NyrNxk","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"section","paramType":"d","paramKey":"irl","hasRuntimePrefetch":false,"slots":{"children":{"name":"slug","paramType":"d","paramKey":"shop","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}

@@ -5,4 +5,4 @@
 :HL["https://image.ibb.co/itBoeK/motor.png","image"]
 :HL["https://image.ibb.co/kqsmzK/servo.png","image"]
 :HL["https://image.ibb.co/h0Npmz/accessories.png","image"]
-0:{"buildId":"y2nggnzojdlEICsIG_1B9","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"section","paramType":"d","paramKey":"basic-robotics-course","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+0:{"buildId":"3CqBZcc1XPStbkS0DGuJf","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"section","paramType":"d","paramKey":"basic-robotics-course","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}

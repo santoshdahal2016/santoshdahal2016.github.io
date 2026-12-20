@@ -6,6 +6,14 @@
   <atom:link href="https://www.suntos.com.np/rss.xml" rel="self" type="application/rss+xml" />
   <language>en</language>
   <item>
+      <title>Meena: a natural Nepali voice for your voice agent, on a $6 server</title>
+      <link>https://www.suntos.com.np/notes/meena</link>
+      <guid>https://www.suntos.com.np/notes/meena</guid>
+      <category>Model release</category>
+      <description>A Nepali voice that answers fast, sounds natural and runs on the smallest cloud server, with no per-minute fees.</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+<item>
       <title>SETU translates Nepali in two scripts into English</title>
       <link>https://www.suntos.com.np/notes/setu</link>
       <guid>https://www.suntos.com.np/notes/setu</guid>
